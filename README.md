@@ -41,8 +41,8 @@ int main(void)
 ```
 
 ```sh
-cc -Wall -Wextra -Werror main.c -L. -lftprintf -o example
-./example
+cc -Wall -Wextra -Werror main.c libftprintf.a -o test
+./test
 ```
 
 Available Makefile targets:
@@ -63,4 +63,4 @@ The implementation uses no custom data structure: it processes the format string
 - The 42 `ft_printf` subject/specification.
 - `man 3 printf` for the reference formatting function.
 - `man 3 stdarg` for variadic argument handling and `man 2 write` for output.
-- AI assistance was used to draft this README from the repository's source and Makefile. No implementation source files were changed as part of this documentation task.
+- AI was used as a supplementary learning resource to explore C programming concepts, variadic functions, and the behaviour of the standard printf() function.
